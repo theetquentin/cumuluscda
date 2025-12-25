@@ -1,0 +1,16 @@
+# Eclipse
+bin/
+*/bin/
+*.class
+.metadata/
+.recommenders/
+*.launch
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Maven/Gradle (au cas où)
+target/
+build/
+.gradle/
